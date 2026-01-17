@@ -1,0 +1,62 @@
+3/30/2025 12:13:12 PM [Networking]: Weapons database failed to load.
+3/30/2025 12:13:10 PM [VoiceChat]: Database query timeout while fetching inventory.
+3/30/2025 12:13:08 PM [Database]: Failed to load FiveM resource.
+3/30/2025 12:13:06 PM [UI]: CRITICAL ERROR - Critical system failure. Immediate restart required.
+3/30/2025 12:13:04 PM [UI]: ERROR - UI refresh failure. Data not updated correctly.
+3/30/2025 12:13:02 PM [Networking]: Error parsing configuration file.
+3/30/2025 12:13:00 PM [UI]: Weapons database failed to load.
+3/30/2025 12:12:58 PM [Networking]: ERROR - UI refresh failure. Data not updated correctly.
+3/30/2025 12:12:56 PM [Scripting]: CRITICAL ERROR - Critical system failure. Immediate restart required.
+3/30/2025 12:12:54 PM [VoiceChat]: Network latency exceeded safe threshold.
+3/30/2025 12:12:52 PM [Networking]: Timeout during client handshake.
+3/30/2025 12:12:50 PM [Database]: Player customization file failed to apply.
+3/30/2025 12:12:48 PM [Database]: Voice chat module failed to initialize.
+3/30/2025 12:12:46 PM [UI]: HUD failed to load properly – missing element.
+3/30/2025 12:12:44 PM [Database]: Unexpected disconnection from game server.
+3/30/2025 12:12:42 PM [UI]: Error in vehicle handling data – physics mismatch.
+3/30/2025 12:12:40 PM [VoiceChat]: Anti-cheat system detected unusual activity.
+3/30/2025 12:12:38 PM [UI]: Unexpected disconnection from game server.
+3/30/2025 12:12:36 PM [Networking]: Timeout during client handshake.
+3/30/2025 12:12:34 PM [VoiceChat]: Error parsing configuration file.
+3/30/2025 12:12:32 PM [Networking]: Weapons database failed to load.
+3/30/2025 12:12:30 PM [VoiceChat]: ERROR - UI refresh failure. Data not updated correctly.
+3/30/2025 12:12:28 PM [Scripting]: Player sync error detected.
+3/30/2025 12:12:26 PM [VoiceChat]: CRITICAL ERROR - Critical system failure. Immediate restart required.
+3/30/2025 12:12:24 PM [Database]: Weapons database failed to load.
+3/30/2025 12:12:22 PM [UI]: Weapons database failed to load.
+3/30/2025 12:12:20 PM [Networking]: Player customization file failed to apply.
+3/30/2025 12:12:18 PM [Networking]: Client crash due to invalid model ID.
+3/30/2025 12:12:16 PM [Database]: Script runtime error in ox_lib.
+3/30/2025 12:12:14 PM [Scripting]: Keybind conflicts detected – resetting defaults.
+3/30/2025 12:12:12 PM [UI]: Server tick rate dropped below recommended level.
+3/30/2025 12:12:10 PM [Scripting]: Player sync error detected.
+3/30/2025 12:12:08 PM [UI]: ERROR - UI refresh failure. Data not updated correctly.
+3/30/2025 12:12:06 PM [Networking]: Invalid spawn location detected – resetting position.
+3/30/2025 12:12:04 PM [VoiceChat]: Unexpected disconnection from game server.
+3/30/2025 12:12:02 PM [Networking]: Anti-cheat system detected unusual activity.
+3/30/2025 12:12:00 PM [VoiceChat]: Database query timeout while fetching inventory.
+3/30/2025 12:11:58 PM [Networking]: Voice chat module failed to initialize.
+3/30/2025 12:11:56 PM [Networking]: Database query timeout while fetching inventory.
+3/30/2025 12:11:54 PM [VoiceChat]: Unexpected disconnection from game server.
+3/30/2025 12:11:51 PM [Database]: HUD failed to load properly – missing element.
+3/30/2025 12:11:49 PM [Scripting]: Voice chat module failed to initialize.
+3/30/2025 12:11:47 PM [Database]: Streaming asset failed to load – missing dependency.
+3/30/2025 12:11:45 PM [Database]: ERROR - UI refresh failure. Data not updated correctly.
+3/30/2025 12:11:43 PM [Networking]: Keybind conflicts detected – resetting defaults.
+3/30/2025 12:11:41 PM [Networking]: CRITICAL ERROR - Critical system failure. Immediate restart required.
+3/30/2025 12:11:39 PM [UI]: Failed to load FiveM resource.
+3/30/2025 12:11:37 PM [Database]: Weather sync failure – reverting to default.
+3/30/2025 12:11:35 PM [Database]: CRITICAL ERROR - Critical system failure. Immediate restart required.
+3/30/2025 12:11:33 PM [Scripting]: CRITICAL ERROR - Critical system failure. Immediate restart required.
+3/30/2025 12:11:31 PM [Networking]: Database connection lost.
+3/30/2025 12:11:29 PM [Database]: Network latency exceeded safe threshold.
+3/30/2025 12:11:27 PM [Scripting]: ERROR - UI refresh failure. Data not updated correctly.
+3/30/2025 12:11:25 PM [VoiceChat]: CRITICAL ERROR - Critical system failure. Immediate restart required.
+3/30/2025 12:11:23 PM [Scripting]: ERROR - UI refresh failure. Data not updated correctly.
+3/30/2025 12:11:21 PM [Scripting]: Weather sync failure – reverting to default.
+3/30/2025 12:11:19 PM [UI]: Server tick rate dropped below recommended level.
+3/30/2025 12:11:17 PM [VoiceChat]: ERROR - UI refresh failure. Data not updated correctly.
+3/30/2025 12:11:15 PM [VoiceChat]: Failed to fetch player data from server.
+3/30/2025 12:11:13 PM [VoiceChat]: Keybind conflicts detected – resetting defaults.
+3/30/2025 12:11:11 PM [Scripting]: CRITICAL ERROR - Critical system failure. Immediate restart required.
+3/30/2025 12:11:09 PM [Scripting]: ERROR - UI refresh failure. Data not updated correctly.

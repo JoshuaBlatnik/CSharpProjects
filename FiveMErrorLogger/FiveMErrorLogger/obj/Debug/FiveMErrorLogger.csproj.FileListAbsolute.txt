@@ -1,0 +1,10 @@
+E:\C# Class\FiveMErrorLogger\FiveMErrorLogger\bin\Debug\FiveMErrorLogger.exe.config
+E:\C# Class\FiveMErrorLogger\FiveMErrorLogger\bin\Debug\FiveMErrorLogger.exe
+E:\C# Class\FiveMErrorLogger\FiveMErrorLogger\bin\Debug\FiveMErrorLogger.pdb
+E:\C# Class\FiveMErrorLogger\FiveMErrorLogger\obj\Debug\FiveMErrorLogger.csproj.AssemblyReference.cache
+E:\C# Class\FiveMErrorLogger\FiveMErrorLogger\obj\Debug\FiveMErrorLogger.Properties.Resources.resources
+E:\C# Class\FiveMErrorLogger\FiveMErrorLogger\obj\Debug\FiveMErrorLogger.csproj.GenerateResource.cache
+E:\C# Class\FiveMErrorLogger\FiveMErrorLogger\obj\Debug\FiveMErrorLogger.csproj.CoreCompileInputs.cache
+E:\C# Class\FiveMErrorLogger\FiveMErrorLogger\obj\Debug\FiveMErrorLogger.exe
+E:\C# Class\FiveMErrorLogger\FiveMErrorLogger\obj\Debug\FiveMErrorLogger.pdb
+E:\C# Class\FiveMErrorLogger\FiveMErrorLogger\obj\Debug\FiveMErrorLogger.Form1.resources

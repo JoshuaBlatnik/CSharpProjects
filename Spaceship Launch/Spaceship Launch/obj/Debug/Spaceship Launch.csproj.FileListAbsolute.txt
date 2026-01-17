@@ -1,0 +1,7 @@
+E:\C# Class\Spaceship Launch\Spaceship Launch\bin\Debug\Spaceship Launch.exe.config
+E:\C# Class\Spaceship Launch\Spaceship Launch\bin\Debug\Spaceship Launch.exe
+E:\C# Class\Spaceship Launch\Spaceship Launch\bin\Debug\Spaceship Launch.pdb
+E:\C# Class\Spaceship Launch\Spaceship Launch\obj\Debug\Spaceship Launch.csproj.AssemblyReference.cache
+E:\C# Class\Spaceship Launch\Spaceship Launch\obj\Debug\Spaceship Launch.csproj.CoreCompileInputs.cache
+E:\C# Class\Spaceship Launch\Spaceship Launch\obj\Debug\Spaceship Launch.exe
+E:\C# Class\Spaceship Launch\Spaceship Launch\obj\Debug\Spaceship Launch.pdb
